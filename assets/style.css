@@ -1234,7 +1234,8 @@ p { margin: 0; }
   to { opacity: 1; transform: none; }
 }
 
-body { animation: pageIn .38s ease-out both; }
+main { animation: pageIn .38s ease-out both; }
+.site-header { animation: pageIn .3s ease-out both; }
 
 .js [data-reveal] {
   opacity: 0;
@@ -1272,7 +1273,7 @@ body { animation: pageIn .38s ease-out both; }
 .js .price-table, .js .table-card { transform: none; }
 
 @media (prefers-reduced-motion: reduce) {
-  body { animation: none; }
+  main, .site-header { animation: none; }
   .js [data-reveal] { opacity: 1 !important; transform: none !important; transition: none !important; }
   .project, .phone-card, .pay-card, .table-card, .photo, .facts__item, .photo img, .btn { transition: none !important; }
   .project:hover, .phone-card:hover, .pay-card:hover, .photo:hover img, .btn:hover { transform: none !important; filter: none !important; }
